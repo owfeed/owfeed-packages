@@ -14,8 +14,8 @@ KIND="manifest"
 # names the repository it was released from, and tools/fetch.sh refuses one that names
 # another, so the pin follows the rename; the package name and the key stay.
 REPO="Medvedolog/luci-app-podkop-bearguard"
-VERSION="0.19.24-r1"
-TAG="0.19.24-1"
+VERSION="0.20.3-r1-r1"
+TAG="0.20.3-r1"
 
 SIG_KEY="keys/luci-app-podkop-bot.pub"
 SIG_KEY_ID="d6971b8a1b9a8ba4"
